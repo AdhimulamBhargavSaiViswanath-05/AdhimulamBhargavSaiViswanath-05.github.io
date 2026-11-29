@@ -166,7 +166,7 @@ function App() {
           <SectionHeading
             eyebrow="Foundation"
             title="About"
-            description="Currently an AI Engineer Intern at Paytm in Bengaluru, building machine learning and data science solutions with a fintech-first mindset."
+            description="Worked on Data Science, ML Evaluation, LookML, SQL, and Funnel Analytics, contributing to data-driven solutions and web-based visualizations."
           />
 
           <div className="about-grid">
