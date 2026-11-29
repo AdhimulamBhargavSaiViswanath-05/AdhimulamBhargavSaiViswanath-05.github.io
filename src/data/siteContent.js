@@ -171,11 +171,11 @@ export const experience = [
   {
     title: 'AI Engineer Intern',
     org: 'Paytm · Internship',
-    period: 'Jun 2026 - Present',
+    period: 'Jun 2026 - Oct 2026',
     logo: asset('paytm_logo.jpg'),
     details: [
       'Bengaluru, Karnataka, India · On-site.',
-      'Started as an AI Engineer Intern and am currently gaining exposure to real-world AI workflows, data-driven systems, and problem-solving in a fintech environment while learning from industry practices.'
+      'Worked on Data Science, ML Evaluation, LookML, SQL, and Funnel Analytics, contributing to data-driven solutions and web-based visualizations.'
     ]
   },
   {
