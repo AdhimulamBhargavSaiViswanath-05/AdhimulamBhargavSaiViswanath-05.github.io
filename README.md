@@ -39,9 +39,13 @@ I enjoy working across the full cycle of an idea: researching it, designing it, 
 
 ## 💼 Experience
 
-**AI Engineer Intern · Paytm** &nbsp;|&nbsp; *Jun 2026 – Present*
-- Contributing to AI and analytics platform development for fintech applications.
-- Developing and debugging React-based features, working with Git, Bitbucket, Jira, and agile workflows.
+**AI Engineer Intern · Paytm** &nbsp;|&nbsp; *Jun 2026 – Oct 2026*
+- Contributed to data science initiatives involving ML evaluation, benchmarking, and technical research.
+- Worked with Google LookML semantic layers, metadata-driven views and explores for recharge, payments, and UPI domains.
+- Developed a Funnel Hub visualization in Paytm's web interface to track user journeys, conversion stages, and drop-offs.
+- Worked on SQL, MetaQL, database operations, and metadata-driven data workflows.
+- Contributed to React-based UI enhancements and software development workflows using Jira and Bitbucket.
+- Analyzed AI/ML research papers and documented technical findings to support engineering initiatives.
 
 **AWS Cloud Computing & DevOps Intern (Team Lead) · APSSDC x AWS Academy** &nbsp;|&nbsp; *May 2026 – Jul 2026*
 - Led a team to develop and deploy a full-stack application during the AWS Cloud & DevOps internship.
